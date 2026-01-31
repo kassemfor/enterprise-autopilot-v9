@@ -1,0 +1,16 @@
+{
+  "run_id": "run_1769791237",
+  "project_id": "prj_83cf7083ed",
+  "goal": "generate aligned HLD to meet Potash Data strategy",
+  "templates": [],
+  "outputs": [],
+  "consistency": {
+    "issues": [],
+    "summary": "No artifacts to check",
+    "auto_fix_plan": []
+  },
+  "scoring": {
+    "enabled": false,
+    "rubric_id": ""
+  }
+}

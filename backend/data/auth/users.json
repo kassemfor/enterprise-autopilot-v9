@@ -1,0 +1,22 @@
+[
+  {
+    "username": "admin",
+    "role": "admin",
+    "password_hash": "$2b$12$3hMICNBXl55..TAnvtzSVuJX5GnqWbJjGOqgE8eb/wjVPE4Ym.mGS"
+  },
+  {
+    "username": "author",
+    "role": "author",
+    "password_hash": "$2b$12$LxoGW813w9yDxJEn7dX5d.B9GA9EfEBxA8sDhGDd6oYTH1PUwNIsK"
+  },
+  {
+    "username": "reviewer",
+    "role": "reviewer",
+    "password_hash": "$2b$12$hoXWCizlw0wJG.2mmL/o9.zvKjZcvtLeSEvWNK5ikRNlxxExsrjNO"
+  },
+  {
+    "username": "viewer",
+    "role": "viewer",
+    "password_hash": "$2b$12$hlUPBtQlRhGJVDvsRpd0eOcX0Swi/97W6xWTiCBr34IBa4e4rAJcm"
+  }
+]

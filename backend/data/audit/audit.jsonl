@@ -1,0 +1,66 @@
+{"ts": 1769790037, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769790088, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769790105, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769790115, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_5a8b71be5e", "name": "My Org", "created_at": 1769790115}}
+{"ts": 1769790131, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_c1414357a4", "name": "My OrgTestOrg", "created_at": 1769790131}}
+{"ts": 1769790138, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_8dbd675f90", "name": "My OrgTestOrg", "created_at": 1769790138}}
+{"ts": 1769790146, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_9982517bcd", "name": "TestOrgMy OrgTestOrg", "created_at": 1769790146}}
+{"ts": 1769790152, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_79ebaab582", "name": "TestOrg", "created_at": 1769790152}}
+{"ts": 1769790159, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_af982440e2", "name": "TestOrg", "created_at": 1769790159}}
+{"ts": 1769790170, "action": "project.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "org_id": "org_9982517bcd", "name": "My Project", "created_at": 1769790170}}
+{"ts": 1769790206, "action": "project.bootstrap", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "template_id": "tpl_bc134d4e64", "rubric_id": "rb_2dacca26ad", "policy_id": "pol_703ec51fb9"}}
+{"ts": 1769791172, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769791237, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769791237", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "", "templates": [], "pack_id": ""}}
+{"ts": 1769791529, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769791495", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "", "templates": ["tpl_8766b6d74b"], "pack_id": ""}}
+{"ts": 1769791727, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769791696", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "", "templates": ["tpl_8766b6d74b"], "pack_id": ""}}
+{"ts": 1769791762, "action": "template_pack.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "pack_id": "pack_8fb438f640", "template_ids": ["tpl_8766b6d74b"]}}
+{"ts": 1769791816, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769791769", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "rb_2dacca26ad", "templates": ["tpl_8766b6d74b"], "pack_id": ""}}
+{"ts": 1769791873, "action": "template_pack.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "pack_id": "pack_19b39332f3", "template_ids": ["tpl_bc134d4e64"]}}
+{"ts": 1769792022, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769792022, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769792022", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "", "templates": [], "pack_id": ""}}
+{"ts": 1769794430, "action": "auth.login", "user": {"username": "reviewer", "role": "reviewer"}, "run_id": null, "details": {}}
+{"ts": 1769795544, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769795697, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769795655", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "rb_2dacca26ad", "templates": ["tpl_8766b6d74b"], "pack_id": "pack_8fb438f640"}}
+{"ts": 1769796105, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769796105", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "", "templates": [], "pack_id": ""}}
+{"ts": 1769796238, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769796238", "details": {"project_id": "prj_83cf7083ed", "rubric_id": "", "templates": [], "pack_id": ""}}
+{"ts": 1769797517, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769797531, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769797542, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_e742d521ac", "name": "My OrgTest Org 2", "created_at": 1769797542}}
+{"ts": 1769797551, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_aad354022a", "name": "My OrgTest Org 2", "created_at": 1769797551}}
+{"ts": 1769797569, "action": "project.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_e8486ed226", "org_id": "org_aad354022a", "name": "My Project", "created_at": 1769797569}}
+{"ts": 1769797577, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_e8486ed226", "role": "project_author"}}
+{"ts": 1769797626, "action": "run.generate", "user": {"username": "admin", "role": "admin"}, "run_id": "run_1769797626", "details": {"project_id": "prj_e8486ed226", "rubric_id": "", "templates": [], "pack_id": ""}}
+{"ts": 1769797817, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769797824, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769797916, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822036, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822716, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822717, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822717, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822717, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822717, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822717, "action": "org.create", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"org_id": "org_76a1d8a654", "name": "Test Org e941bc46", "created_at": 1769822717}}
+{"ts": 1769822717, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822718, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822718, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769822718, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769823102, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769823659, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_author"}}
+{"ts": 1769823669, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_author"}}
+{"ts": 1769823693, "action": "project.bootstrap", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "template_id": "tpl_a6d165668f", "rubric_id": "rb_8d850ba22a", "policy_id": "pol_21658e1b00"}}
+{"ts": 1769823745, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769823763, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": ""}}
+{"ts": 1769823789, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_author"}}
+{"ts": 1769823836, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_author"}}
+{"ts": 1769823841, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_admin"}}
+{"ts": 1769823843, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_reviewer"}}
+{"ts": 1769823844, "action": "project.bootstrap", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "template_id": "tpl_51018d850d", "rubric_id": "rb_70b20446d0", "policy_id": "pol_38be560faa"}}
+{"ts": 1769823845, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_reviewer"}}
+{"ts": 1769823849, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_author"}}
+{"ts": 1769823850, "action": "project.bootstrap", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "template_id": "tpl_d4437fdedd", "rubric_id": "rb_5fbc619537", "policy_id": "pol_295f1a31a1"}}
+{"ts": 1769824185, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769824203, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_author"}}
+{"ts": 1769824212, "action": "project.bootstrap", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "template_id": "tpl_84b0da693f", "rubric_id": "rb_38419ffd63", "policy_id": "pol_306160947c"}}
+{"ts": 1769824251, "action": "auth.login", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {}}
+{"ts": 1769824278, "action": "project.membership.set", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"username": "author", "project_id": "prj_83cf7083ed", "role": "project_author"}}
+{"ts": 1769824281, "action": "project.bootstrap", "user": {"username": "admin", "role": "admin"}, "run_id": null, "details": {"project_id": "prj_83cf7083ed", "template_id": "tpl_87d92319c4", "rubric_id": "rb_e9e52fd843", "policy_id": "pol_6224cc2d5a"}}

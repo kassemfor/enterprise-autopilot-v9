@@ -1,0 +1,12 @@
+rubric_name: Security + Architecture Quality
+version: 1
+criteria:
+  - id: sec_controls
+    name: Security controls present
+    description: Mentions IAM/RBAC, encryption, audit logging.
+    max_score: 5
+  - id: nfrs
+    name: NFRs addressed
+    description: Performance, availability, scalability, DR, observability.
+    max_score: 5
+pass_threshold: 7

@@ -1,0 +1,15 @@
+policy_name: "Publish Gate - Security & Ops"
+require:
+  - type: contains_any
+    artifact: HLD
+    terms: ["IAM", "Identity", "RBAC"]
+  - type: contains_any
+    artifact: HLD
+    terms: ["encryption", "KMS", "key management"]
+  - type: contains_any
+    artifact: TSA
+    terms: ["CI/CD", "pipeline", "deployment"]
+deny:
+  - type: contains
+    artifact: "*"
+    term: "TBD"

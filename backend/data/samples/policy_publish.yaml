@@ -1,0 +1,9 @@
+policy_name: Publish Gate - Must be Ready
+require:
+  - type: contains_any
+    artifact: MAIN
+    terms: ["IAM", "RBAC", "encryption", "logging"]
+deny:
+  - type: contains
+    artifact: MAIN
+    term: "TBD"

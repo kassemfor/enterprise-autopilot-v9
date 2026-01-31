@@ -1,0 +1,45 @@
+rubric_name: "Enterprise Architecture Quality Gate"
+threshold: 0.75
+artifacts:
+  HLD:
+    criteria:
+      - id: exec_summary
+        weight: 0.15
+        description: "Has an Executive Summary with business context and outcomes"
+      - id: target_architecture
+        weight: 0.20
+        description: "Describes target architecture components and interactions"
+      - id: security_controls
+        weight: 0.20
+        description: "Includes IAM, encryption, logging/monitoring, key management"
+      - id: nfrs
+        weight: 0.15
+        description: "NFRs: availability, resiliency, scalability, performance, DR"
+      - id: risks
+        weight: 0.10
+        description: "Identifies top risks and mitigations"
+      - id: decisions
+        weight: 0.20
+        description: "Captures key architecture decisions (ADRs) and tradeoffs"
+  LLD:
+    criteria:
+      - id: interfaces
+        weight: 0.35
+        description: "Defines interfaces/APIs/events, contracts, and failure handling"
+      - id: data_model
+        weight: 0.35
+        description: "Logical and physical data model (keys, constraints)"
+      - id: operational
+        weight: 0.30
+        description: "Runbook items: alerts, SLOs, observability, scaling"
+  TSA:
+    criteria:
+      - id: deployment
+        weight: 0.40
+        description: "Deployment architecture: environments, CI/CD, rollback, DR"
+      - id: integrations
+        weight: 0.30
+        description: "Integration architecture: auth, connectivity, throughput, retries"
+      - id: compliance
+        weight: 0.30
+        description: "Compliance and policy mapping"

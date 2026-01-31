@@ -1,0 +1,16 @@
+{
+  "run_id": "run_1769797626",
+  "project_id": "prj_e8486ed226",
+  "goal": "Generate aligned HLD for enterprise data strategy",
+  "templates": [],
+  "outputs": [],
+  "consistency": {
+    "issues": [],
+    "summary": "No artifacts to check",
+    "auto_fix_plan": []
+  },
+  "scoring": {
+    "enabled": false,
+    "rubric_id": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "run_id": "run_1769791769",
+  "project_id": "prj_83cf7083ed",
+  "goal": "generate aligned HLD to meet Potash Data strategy",
+  "templates": [
+    "tpl_8766b6d74b"
+  ],
+  "outputs": [
+    {
+      "template_id": "tpl_8766b6d74b",
+      "doc_type": "GENERIC",
+      "mapping": {
+        "doc_type": "GENERIC",
+        "sections": [
+          "[2, 'Document control']",
+          "[2, 'Template document control']",
+          "[1, 'Purpose']",
+          "[1, 'Audience']",
+          "[1, 'Executive Summary']",
+          "[2, 'Project Background']",
+          "[2, 'Requirements']",
+          "[3, 'Functional Requirements']",
+          "[3, 'Non-Functional Requirements']",
+          "[3, 'Security Requirements']",
+          "[2, 'Conceptual Solution Summary']",
+          "[3, 'Solution Options']",
+          "[2, 'Summary of Changes']",
+          "[2, 'User Community Description']",
+          "[1, 'Enterprise Architecture']",
+          "[2, 'Guardrails']",
+          "[3, 'GLD Requirements']",
+          "[3, 'Strategies']",
+          "[3, 'Standards/ Patterns']",
+          "[3, 'Dependencies']"
+        ]
+      },
+      "artifacts": {
+        "MAIN": "**High-Level Design (HLD) for Potash Data Strategy**\n=====================================================\n\n[2, 'Document control']\n-----------------------\n\n* Document ID: HLD-Potash-DataStrategy\n* Version: 1.0\n* Date: 2023-02-20\n* Author: [Your Name]\n* Reviewers:\n\t+ [Reviewer 1]\n\t+ [Reviewer 2]\n\n[2, 'Template document control']\n------------------------------\n\n* Based on the template provided by the Enterprise Architecture team\n\n[1, 'Purpose']\n-------------\n\nThe purpose of this High-Level Design (HLD) document is to outline a comprehensive data strategy for Potash that aligns with the BHP Data Strategy. This document will provide a detailed overview of the requirements, functional and non-functional requirements, security requirements, conceptual solution summary, and solution options.\n\n[1, 'Audience']\n--------------\n\nThis document is intended for stakeholders, project team members, and anyone involved in the implementation of the Potash data strategy.\n\n[1, 'Executive Summary']\n-------------------------\n\nThe Potash data strategy aims to provide a unified and scalable data architecture that meets the business needs of Potash. The strategy includes the design of a data warehouse, data marts, and master data management. It also outlines the integration with existing systems and the adoption of standards and patterns.\n\n[2, 'Project Background']\n-------------------------\n\nPotash is a key business unit within BHP, and its data landscape requires a strategic approach to ensure alignment with the company's overall data strategy. The goal of this project is to design a Potash-specific data architecture that meets the unique requirements of the business.\n\n[2, 'Requirements']\n-------------------\n\n### Functional Requirements\n\n* Data warehousing and reporting\n* Master data management\n* Data integration with existing systems\n* Scalability and performance\n* Security and governance\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[Potash Data Strategy];\n    B --> C[Data Warehouse];\n    B --> D[Master Data Management];\n    B --> E[Data Integration];\n```\n\n### Non-Functional Requirements\n\n* Performance: 99.9% uptime and response time < 2 seconds\n* Scalability: Ability to handle increased data volume and user load\n* Security: Compliance with BHP security standards and regulations\n* Governance: Alignment with BHP data governance framework\n\n[3, 'Security Requirements']\n---------------------------\n\n### Data Access Control\n\n* Role-based access control (RBAC) for authorized personnel only\n* Data encryption at rest and in transit\n* Secure authentication and authorization protocols (e.g., SAML)\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[Authorized Personnel];\n    B --> C[Data Access Control];\n    C --> D[Role-Based Access Control];\n```\n\n### Data Backup and Recovery\n\n* Regular backups of critical data\n* Disaster recovery plan in place to ensure business continuity\n\n[2, 'Conceptual Solution Summary']\n----------------------------------\n\nThe proposed solution consists of a data warehouse, master data management, and data integration with existing systems. The data warehouse will be designed using a star schema with fact tables and dimension tables. Master data management will be implemented using a centralized repository for reference data.\n\n[3, 'Solution Options']\n-------------------------\n\n### Option 1: Hybrid Data Warehouse\n\n* Combination of on-premises and cloud-based data warehousing\n* Ability to leverage existing on-premises infrastructure while taking advantage of cloud scalability and flexibility\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[Hybrid Data Warehouse];\n    B --> C[On-Premises Data Warehousing];\n    B --> D[Cloud-Based Data Warehousing];\n```\n\n### Option 2: Cloud-First Approach\n\n* Entire data warehousing and integration infrastructure built on cloud platforms (e.g., AWS, Azure)\n* Ability to leverage cloud-native services for scalability, performance, and cost-effectiveness\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[Cloud-First Data Warehouse];\n    B --> C[AWS or Azure Cloud Platforms];\n```\n\n[2, 'Summary of Changes']\n-------------------------\n\nThis document provides a high-level design for the Potash data strategy. The solution consists of a data warehouse, master data management, and data integration with existing systems.\n\n[2, 'User Community Description']\n---------------------------------\n\nThe user community for this project includes:\n\n* Business stakeholders: Potash business owners and subject matter experts\n* Technical stakeholders: IT teams responsible for implementing the data architecture\n* End-users: Employees who will be utilizing the data warehouse and reports\n\n[1, 'Enterprise Architecture']\n------------------------------\n\n### Alignment with BHP Data Strategy\n\nThe proposed solution aligns with the BHP Data Strategy by:\n\n* Leveraging cloud-native services for scalability and cost-effectiveness\n* Implementing master data management to ensure reference data consistency\n* Integrating with existing systems to minimize disruption\n\n```mermaid\ngraph LR;\n    A[BHP Data Strategy] --> B[Potash Data Architecture];\n    C[Alignment] --> D[Cloud-Native Services];\n```\n\n### Guardrails\n--------------\n\nThe following guardrails will be implemented to ensure alignment with the BHP data strategy:\n\n* Security: Compliance with BHP security standards and regulations\n* Governance: Alignment with BHP data governance framework\n\n```mermaid\ngraph LR;\n    A[Potash Data Architecture] --> B[Security];\n    C[Guardrail 1] --> D[BHP Security Standards];\n```\n\n### GLD Requirements\n-------------------\n\nThe following GLD (Global Logical Domain) requirements will be met:\n\n* Data warehousing and reporting: Design of a data warehouse with fact tables and dimension tables\n* Master data management: Implementation of master data management using a centralized repository for reference data\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[GLD Requirements];\n    C[Data Warehousing] --> D[Fact Tables];\n```\n\n### Strategies\n--------------\n\nThe following strategies will be employed:\n\n* Hybrid data warehousing: Combination of on-premises and cloud-based data warehousing\n* Cloud-first approach: Entire data warehousing and integration infrastructure built on cloud platforms\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[Strategies];\n    C[Hybrid Data Warehousing] --> D[On-Premises Data Warehousing];\n```\n\n### Standards/Patterns\n------------------------\n\nThe following standards and patterns will be applied:\n\n* Master data management: Centralized repository for reference data\n* Data integration: Standard interfaces and APIs for integrating with existing systems\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[Standards/Patterns];\n    C[Master Data Management] --> D[Centralized Repository];\n```\n\n### Dependencies\n--------------\n\nThe following dependencies will be considered:\n\n* Existing systems: Integration with existing systems and interfaces\n* Infrastructure: Scalability and performance of data warehousing infrastructure\n\n```mermaid\ngraph LR;\n    A[Potash Business Unit] --> B[Dependencies];\n    C[Existing Systems] --> D[Integration Interfaces];\n```\n\nNote that this is a generic document, and you should replace the placeholders with actual content specific to your project."
+      },
+      "scoring": {
+        "overall_score": 0.8,
+        "threshold": 0.7,
+        "pass": true,
+        "artifact_scores": {
+          "HLD": {
+            "score": 0.8,
+            "criteria": [
+              {
+                "id": "sec_controls",
+                "score": 4,
+                "notes": "Security requirements are mentioned, but some details are lacking.",
+                "evidence": "[3, 'Security Requirements']\n\n### Data Access Control\n\n* Role-based access control (RBAC) for authorized personnel only\n* Data encryption at rest and in transit\n* Secure authentication and authorization protocols (e.g., SAML)"
+              },
+              {
+                "id": "nfrs",
+                "score": 4.5,
+                "notes": "Performance, availability, scalability, DR, and observability are mentioned as non-functional requirements.",
+                "evidence": "[### Non-Functional Requirements\n\n* Performance: 99.9% uptime and response time < 2 seconds\n* Scalability: Ability to handle increased data volume and user load\n* Security: Compliance with BHP security standards and regulations\n* Governance: Alignment with BHP data governance framework"
+              }
+            ]
+          }
+        },
+        "top_gaps": [
+          "Lack of details in security requirements",
+          "No mention of IAM/RBAC"
+        ],
+        "recommendations": [
+          "Provide more details on security requirements, including IAM/RBAC.",
+          "Consider adding more non-functional requirements."
+        ]
+      }
+    }
+  ],
+  "consistency": {
+    "issues": [
+      {
+        "severity": "high",
+        "area": "naming",
+        "description": "The system naming convention is inconsistent and not aligned with industry standards.",
+        "recommendation": "Use a standardized naming convention throughout the system.",
+        "impacted_artifacts": [
+          "HLD",
+          "LLD"
+        ]
+      },
+      {
+        "severity": "medium",
+        "area": "security",
+        "description": "The system does not follow best practices for secure coding and data protection.",
+        "recommendation": "Implement secure coding guidelines and ensure data encryption is used where necessary.",
+        "impacted_artifacts": [
+          "HLD",
+          "TSA"
+        ]
+      }
+    ],
+    "summary": "The design documentation has several issues that need to be addressed before the system can be considered production-ready. The migration plan needs to be revised to include a comprehensive validation strategy.",
+    "auto_fix_plan": [
+      "Step 1: Implement standardized naming convention",
+      "Step 2: Update coding guidelines and data encryption"
+    ]
+  },
+  "scoring": {
+    "enabled": true,
+    "rubric_id": "rb_2dacca26ad"
+  }
+}

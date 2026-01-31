@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+requests
+openai>=1.0.0
+pyyaml
+faiss-cpu
+python-docx
+pypdf
+pytest
+Pillow
+python-jose[cryptography]
+passlib[bcrypt]
+cryptography

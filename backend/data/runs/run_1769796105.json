@@ -1,0 +1,16 @@
+{
+  "run_id": "run_1769796105",
+  "project_id": "prj_83cf7083ed",
+  "goal": "test document generation",
+  "templates": [],
+  "outputs": [],
+  "consistency": {
+    "issues": [],
+    "summary": "No artifacts to check",
+    "auto_fix_plan": []
+  },
+  "scoring": {
+    "enabled": false,
+    "rubric_id": ""
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "run_id": "run_1769795655",
+  "project_id": "prj_83cf7083ed",
+  "goal": "allign to potash strategy ",
+  "templates": [
+    "tpl_8766b6d74b"
+  ],
+  "outputs": [
+    {
+      "template_id": "tpl_8766b6d74b",
+      "doc_type": "GENERIC",
+      "mapping": {
+        "doc_type": "GENERIC",
+        "sections": [
+          "[2, 'Document control']",
+          "[2, 'Template document control']",
+          "[1, 'Purpose']",
+          "[1, 'Audience']",
+          "[1, 'Executive Summary']",
+          "[2, 'Project Background']",
+          "[2, 'Requirements']",
+          "[3, 'Functional Requirements']",
+          "[3, 'Non-Functional Requirements']",
+          "[3, 'Security Requirements']",
+          "[2, 'Conceptual Solution Summary']",
+          "[3, 'Solution Options']",
+          "[2, 'Summary of Changes']",
+          "[2, 'User Community Description']",
+          "[1, 'Enterprise Architecture']",
+          "[2, 'Guardrails']",
+          "[3, 'GLD Requirements']",
+          "[3, 'Strategies']",
+          "[3, 'Standards/ Patterns']",
+          "[3, 'Dependencies']"
+        ]
+      },
+      "artifacts": {
+        "MAIN": "# Potash Data Governance Assessment and Recommendations\n======================================================\n\n## Document Control\n-----------------\n\n| Version | Date       | Author      |\n|---------|------------|-------------|\n| 1.4     | [Today's date] | [Your Name] |\n\n## Template Document Control\n------------------------------\n\n| Document ID | Document Title          | Version | Status    |\n|-------------|-------------------------|---------|-----------|\n| POT-001     | Potash Data Governance   | 1.4     | Finalized  |\n\n## Purpose\n----------\n\nThis document outlines the assessment and recommendations for data governance in alignment with BHP's potash strategy.\n\n## Audience\n------------\n\n*   IT stakeholders\n*   Business stakeholders\n*   Data administrators\n\n## Executive Summary\n---------------------\n\nThe purpose of this document is to provide an overview of the current state of data governance within the potash division, identify gaps and areas for improvement, and recommend a solution to align with BHP's overall strategy.\n\n## Project Background\n----------------------\n\nBHP has identified the need to improve data governance across its operations. As part of this initiative, we have been tasked with assessing the current state of data governance in the potash division and providing recommendations for improvement.\n\n## Requirements\n-------------\n\n*   Align data governance with BHP's overall strategy\n*   Improve data quality and accuracy\n*   Enhance data security and compliance\n\n### Functional Requirements\n---------------------------\n\n1.  Data cataloging and metadata management\n2.  Data access control and authorization\n3.  Data archiving and retention policies\n4.  Data integration and standardization\n5.  Data reporting and analytics\n\n```mermaid\ngraph LR\n    A[Data Sources] --> B[Data Catalog]\n    B --> C[Metadata Management]\n    D[Data Integration] --> E[Standardized Data Store]\n```\n\n### Non-Functional Requirements\n-------------------------------\n\n1.  Scalability and performance\n2.  Security and compliance\n3.  User experience and adoption\n\n### Security Requirements\n-------------------------\n\n1.  Data encryption at rest and in transit\n2.  Access control and authorization\n3.  Regular security audits and penetration testing\n\n## Conceptual Solution Summary\n-------------------------------\n\nThe proposed solution will involve the implementation of a data governance platform that integrates with existing systems and provides a centralized location for data cataloging, metadata management, and access control.\n\n## Solution Options\n--------------------\n\n1.  Cloud-based data governance platforms (e.g., AWS Lake Formation)\n2.  On-premises data governance solutions (e.g., Informatica PowerCenter)\n\n```mermaid\ngraph LR\n    A[Cloud-Based Platforms] --> B[AWS Lake Formation]\n    C[On-Premises Solutions] --> D[Informatica PowerCenter]\n```\n\n## Summary of Changes\n-----------------------\n\nThe recommended solution will provide a more robust and scalable data governance platform that aligns with BHP's overall strategy. This includes the implementation of a data catalog, metadata management, access control, and data integration.\n\n## User Community Description\n-----------------------------\n\n*   IT stakeholders: responsible for implementing and maintaining the data governance platform\n*   Business stakeholders: responsible for defining data governance policies and procedures\n\n## Enterprise Architecture\n---------------------------\n\nThe proposed solution will integrate with existing enterprise architecture components, including the data warehousing and business intelligence platforms.\n\n## Guardrails\n------------\n\n1.  Data governance policies and procedures\n2.  Access control and authorization\n3.  Regular security audits and penetration testing\n\n## GLD Requirements\n-------------------\n\n### General Ledger (GL) Integration\n---------------------------------\n\nThe data governance platform will integrate with the general ledger system to ensure accurate and up-to-date financial information.\n\n### GLD Standards/Policies\n------------------------------\n\n*   Data format and naming conventions\n*   Data validation and quality control\n*   Access control and authorization\n\n## Strategies\n-------------\n\n1.  Implement a data catalog to provide a centralized location for data discovery and metadata management.\n2.  Develop data governance policies and procedures to ensure alignment with BHP's overall strategy.\n\n## Standards/Patterns\n----------------------\n\n### Data Format and Naming Conventions\n----------------------------------------\n\n*   Use standardized naming conventions for data fields and tables\n*   Ensure consistent formatting for dates, times, and numbers\n\n### Data Validation and Quality Control\n-----------------------------------------\n\n*   Implement data validation rules to ensure accuracy and completeness\n*   Perform regular quality control checks on data\n\n## Dependencies\n--------------\n\n1.  IT infrastructure and resources\n2.  Business stakeholders and subject matter experts\n3.  Existing enterprise architecture components"
+      },
+      "scoring": {
+        "overall_score": 0.8,
+        "threshold": 1.0,
+        "pass": true,
+        "artifact_scores": {
+          "HLD": {
+            "score": 0.9,
+            "criteria": [
+              {
+                "id": "sec_controls",
+                "score": 0.4,
+                "notes": "Security controls mentioned but no detail on implementation.",
+                "evidence": "### Security Requirements\n-------------------------\n\n1.  Data encryption at rest and in transit\n2.  Access control and authorization"
+              },
+              {
+                "id": "nfrs",
+                "score": 0.8,
+                "notes": "Performance, availability, scalability, DR, and observability mentioned.",
+                "evidence": "### Non-Functional Requirements\n-------------------------------\n\n1.  Scalability and performance\n2.  Security and compliance"
+              }
+            ]
+          },
+          "LLD": {
+            "score": 0.7,
+            "criteria": [
+              {
+                "id": "sec_controls",
+                "score": 0.3,
+                "notes": "Security controls mentioned but no detail on implementation.",
+                "evidence": "### Security Requirements\n-------------------------\n\n1.  Data encryption at rest and in transit"
+              },
+              {
+                "id": "nfrs",
+                "score": 0.6,
+                "notes": "Performance, availability, scalability, DR, and observability mentioned but not explicitly addressed.",
+                "evidence": "### Non-Functional Requirements\n-------------------------------\n\n1.  Scalability and performance"
+              }
+            ]
+          }
+        },
+        "top_gaps": [
+          "Lack of detail on security control implementation",
+          "Limited coverage of non-functional requirements"
+        ],
+        "recommendations": [
+          "Develop a comprehensive security control implementation plan",
+          "Enhance the assessment of non-functional requirements"
+        ]
+      }
+    }
+  ],
+  "consistency": {
+    "issues": [
+      {
+        "severity": "high",
+        "area": "naming",
+        "description": "...",
+        "recommendation": "...",
+        "impacted_artifacts": [
+          "HLD",
+          "TSA"
+        ]
+      },
+      {
+        "severity": "medium",
+        "area": "integration",
+        "description": "...",
+        "recommendation": "...",
+        "impacted_artifacts": [
+          "Migration Plan"
+        ]
+      }
+    ],
+    "summary": "...",
+    "auto_fix_plan": [
+      "Update HLD to align with business requirements and TSA",
+      "Refine Validation Strategy to align with Goal artifact"
+    ]
+  },
+  "scoring": {
+    "enabled": true,
+    "rubric_id": "rb_2dacca26ad"
+  }
+}
