@@ -10,7 +10,9 @@ AUTH_DIR = os.path.join(DATA_DIR, "auth")
 os.makedirs(AUTH_DIR, exist_ok=True)
 USERS_PATH = os.path.join(AUTH_DIR, "users.json")
 
-JWT_SECRET = os.getenv("JWT_SECRET","dev_jwt_secret_change_me")
+JWT_SECRET = os.getenv("JWT_SECRET")
+if not JWT_SECRET:
+    raise ValueError("JWT_SECRET environment variable must be set for production security")
 JWT_ALG = "HS256"
 TOKEN_TTL_SECONDS = 60*60*12
 
