@@ -72,18 +72,21 @@ Open [http://localhost:3000](http://localhost:3000)
 
 ## 📖 User Guide
 
-### Default Credentials
+### User Management & Credentials
 
-| Username | Password | Role |
-|----------|----------|------|
-| admin | admin123 | Administrator |
-| author | author123 | Author |
-| reviewer | reviewer123 | Reviewer |
-| viewer | viewer123 | Viewer |
+**Security Warning**: This application does not include default credentials. User credentials must be configured securely during deployment via:
+
+- **Environment-based configuration** for initial user setup
+- **Secure credential storage** (not in code or documentation)
+- **Role-based access control** (Admin, Author, Reviewer, Viewer)
+- **JWT-based authentication** for API access
+
+**For development/testing**: Configure users through the application's admin interface after deployment.
+
 
 ### Getting Started Workflow
 
-1. **Login** as `admin/admin123`
+1. **Login**: Use your configured credentials (set during deployment)
 2. **Create Organization**: Enter org name → Click "Create Org"
 3. **Create Project**: Select org, enter project name → Click "Create Project"
 4. **Set Membership**: Add users to the project with appropriate roles
